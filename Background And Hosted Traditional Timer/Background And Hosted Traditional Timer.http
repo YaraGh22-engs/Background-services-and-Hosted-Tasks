@@ -1,0 +1,6 @@
+@Background_And_Hosted_Traditional_Timer_HostAddress = http://localhost:5070
+
+GET {{Background_And_Hosted_Traditional_Timer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
